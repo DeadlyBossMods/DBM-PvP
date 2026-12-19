@@ -174,7 +174,7 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization("z727")
 
 L:SetTimerLocalization({
-	TimerRespawn	= "Восст. Вагонетки",
+	TimerRespawn	= "Восст. вагонетки",
 	TimerCart		= "%s"
 })
 
