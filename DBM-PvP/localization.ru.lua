@@ -14,21 +14,21 @@ L:SetTimerLocalization({
 	TimerCap		= "%s",
 	TimerFlag		= "Возрождение флага",
 	TimerInvite		= "%s",
-	TimerWin		= "Победа через", -- May need verification for a more accurate translation
-	TimerStart		= "Начало через", -- May need verification for a more accurate translation
+	TimerWin		= "Победа", -- May need verification for a more accurate translation
+	TimerStart		= "Начало боя", -- May need verification for a more accurate translation
 	TimerShadow		= "Сумеречное зрение"
 })
 
 L:SetOptionLocalization({
 	AutoSpirit			= "Автоматически покидать тело",
-	HideBossEmoteFrame	= "Скрывать фрейм эмоций рейдового босса",
-	ShowBasesToWin		= "Показывать базы, необходимые для победы",
-	TimerCap			= "Отсчет времени до захвата",
-	TimerFlag			= "Отсчет времени до возрождения флага",
-	TimerStart			= "Отсчет времени до начала состязания",
+	HideBossEmoteFrame	= "Скрывать окно эмоций боссов",
+	ShowBasesToWin		= "Показывать число баз для победы",
+	TimerCap			= "Таймер захвата точки",
+	TimerFlag			= "Таймер возрождения флага",
+	TimerStart			= "Таймер начала боя",
 	TimerShadow			= "Отсчет времени до Сумеречного зрения",
-	TimerWin			= "Отсчет времени до выигрыша",
-	ShowRelativeGameTime	= "Заполнение таймера выигрыша относительно времени начала БГ (если отключено, полоса всегда выглядит заполненной)"
+	TimerWin			= "Таймер победы",
+	ShowRelativeGameTime	= "Заполнять полосу победы от начала боя (иначе она всегда полная)"
 })
 
 L:SetMiscLocalization({
@@ -41,15 +41,15 @@ L:SetMiscLocalization({
 	ArenaStart60		= "Одна минута до начала боя на Арене!",
 	ArenaStart30		= "Тридцать секунд до начала боя на Арене!",
 	ArenaStart15		= "Пятнадцать секунд до начала боя на Арене!",
-	ArenaInvite			= "Приглашение на Арену",
+	ArenaInvite			= "Приглашение на арену",
 	BasesToWin			= "Базы, необходимые для победы: %d",
-	WinBarText			= "%s выигрывает",
+	WinBarText			= "%s побеждает",
 	BasesToWinHeader	= "DBM-PvP",
-	FlagReset			= "Флаг был возвращен!", -- Не используется
+	FlagReset			= "Флаг возвращён!", -- Не используется
 	FlagTaken			= "(.+) взял флаг!", -- Не используется
-	FlagCaptured		= ".+ ha%w+ захватил флаг!",
-	FlagDropped			= "Флаг был сброшен!", -- Не используется
-	ExprFlagPickUp		= "(.+) несет флаг (%w+)!", -- Не используется
+	FlagCaptured		= ".+ захватил ha%w+ флаг!",
+	FlagDropped			= "Флаг сброшен!", -- Не используется
+	ExprFlagPickUp		= "(.+) несёт флаг (%w+)!", -- Не используется
 	ExprFlagCaptured	= "(.+) захватывает флаг (%w+)!",
 	ExprFlagReturn		= "(.+) возвращает на базу флаг (%w+)!", -- Не используется
 	Vulnerable1			= "Персонажи, несущие флаг, стали более уязвимы!",
@@ -76,7 +76,7 @@ L:SetMiscLocalization({
 	Fangraal			= "Фанграал",
 	Kronus				= "Крон",
 	-- Health sync frame
-	Stale               = "(несвежий) "
+	Stale               = "(устар.) "
 })
 
 ----------------------
@@ -89,7 +89,7 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	TimerSpawn	= "Отсчет времени до появления Азерита"
+	TimerSpawn	= "Таймер появления Азерита"
 })
 
 ----------------------
@@ -102,7 +102,7 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	TimerBoss	= "Показывать оставшийся таймер босса"
+	TimerBoss	= "Таймер оставшегося времени босса"
 })
 
 L:SetMiscLocalization({
@@ -116,7 +116,7 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization("z1191")
 
 L:SetOptionLocalization({
-	AutoTurnIn	= "Автоматически сдавать задания"
+	AutoTurnIn	= "Автосдача заданий"
 })
 
 -------------------------
@@ -130,8 +130,8 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	TimerCap	= "Показывать таймер захвата",
-	TimerFlag	= "Показывать таймер возрождения флага"
+	TimerCap	= "Таймер захвата точки",
+	TimerFlag	= "Таймер возрождения флага"
 })
 
 ------------------------
@@ -149,17 +149,17 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	TimerSiegeEngine	= "Отсчет времени до создания Осадной машины",
-	WarnSiegeEngine		= "Показывать предупреждение, когда создание Осадной машины завершено",
-	WarnSiegeEngineSoon	= "Показывать предупреждение, когда создание Осадной машины почти завершено",
-	ShowGatesHealth		= "Показывать здоровье поврежденых ворот (значение здоровья может быть некорректным после захода в уже начавшееся поле боя!)"
+	TimerSiegeEngine	= "Таймер готовности Осадной машины",
+	WarnSiegeEngine		= "Предупреждать о готовности Осадной машины",
+	WarnSiegeEngineSoon	= "Предупреждать, что Осадная машина почти готова",
+	ShowGatesHealth		= "Показывать здоровье повреждённых ворот (при входе в уже начавшийся бой значения могут быть неверными)"
 })
 
 L:SetMiscLocalization({
 	GatesHealthFrame		= "Поврежденные ворота",
 	SiegeEngine				= "Осадная машина",
 	GoblinStartAlliance		= "Видите эти взрывчатые бомбы? Используйте их на воротах, пока я ремонтирую осадную машину!",
-	GoblinStartHorde		= "Я буду работать над осадной машиной, я ты меня прикрывай. Вот, можешь пользоваться этими сефориевыми бомбами, если тебе надо взорвать ворота.",
+	GoblinStartHorde		= "Я буду работать над осадной машиной, а ты меня прикрывай. Вот, можешь пользоваться этими сефориевыми бомбами, если тебе надо взорвать ворота.",
 	GoblinHalfwayAlliance	= "Я на полпути! Держите Орду подальше отсюда. В инженерном училище не учат боевым действиям!",
 	GoblinHalfwayHorde		= "Я примерно на полпути! Держите Альянс подальше - драки не в моем контракте!",
 	GoblinFinishedAlliance	= "Моя лучшая работа на данный момент! Эта осадная машина готова к действию!",
@@ -179,8 +179,8 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	TimerRespawn	= "Отсчет времени до восстановления вагонетки",
-	TimerCart		= "Отсчет времени до захвата повозки"
+	TimerRespawn	= "Таймер возрождения Вагонетки",
+	TimerCart		= "Таймер захвата вагонетки"
 })
 
 L:SetMiscLocalization({
@@ -195,7 +195,7 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization("z998")
 
 L:SetOptionLocalization({
-	ShowOrbCarriers	= "Показывать тех, кто носит сферы"
+	ShowOrbCarriers	= "Показывать носителей сфер"
 })
 
 L:SetMiscLocalization({
@@ -209,8 +209,8 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization("m1440")
 
 L:SetOptionLocalization({
-	EstimatedStartTimer = "Отсчет времени до начала события",
-	HealthFrame         = "Показывать инфофрейм со здоровьем босса. Это работает за счет синхронизации здоровья в Вашем рейде и через чат 'криков' с другими рейдами. Это означает, что данная функция работает только в том случае, если есть хотя бы несколько рейдов, распределенных по боссам с установленным DBM-PvP."
+	EstimatedStartTimer = "Таймер начала события",
+	HealthFrame         = "Показывать окно со здоровьем боссов. Здоровье синхронизируется в Вашем рейде и через крики других рейдов, поэтому работает, только если DBM-PvP стоит у нескольких рейдов на боссах."
 })
 
 L:SetTimerLocalization({
@@ -224,7 +224,7 @@ L = DBM:GetModLocalization("m1434")
 
 L:SetMiscLocalization({
 	ParseTimeFromWidget = "(%d+)",
-	ResTimerSelf = "Показывать таймер воскрешения для Вас.",
-	ResTimerParty = "Показывать таймер воскрешения для членов Вашей группы.",
-	ResTimerPartyClassColors = "Использовать цвета классов для таймеров воскрешения членов группы."
+	ResTimerSelf = "Таймер воскрешения для Вас",
+	ResTimerParty = "Таймер воскрешения для группы",
+	ResTimerPartyClassColors = "Цвета классов для таймеров воскрешения группы"
 })
